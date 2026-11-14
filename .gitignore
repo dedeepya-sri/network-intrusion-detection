@@ -1,0 +1,31 @@
+# Python environments and cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Large datasets and temporary data
+data/
+!data/README.md
+
+# Local Hadoop/HDFS storage
+hdfs-storage/
+
+# Local models
+models/
+checkpoints/
+
+# Spark and Hadoop generated files
+spark-warehouse/
+metastore_db/
+derby.log
+logs/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# OS files
+.DS_Store
+Thumbs.db
+/config/hadoop-hdfs/

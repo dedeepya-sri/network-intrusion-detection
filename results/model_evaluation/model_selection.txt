@@ -1,0 +1,18 @@
+UNSW-NB15 BINARY INTRUSION DETECTION
+MODEL SELECTION
+
+Selected primary model: Random Forest
+Saved model: models/binary_random_forest
+
+Reason:
+- Highest accuracy: 98.57%
+- Highest precision: 77.18%
+- Highest F1-score: 87.11%
+- Attack recall: 99.98%
+- Only 4 false negatives out of 19,929 actual attacks.
+
+Alternative model: Gradient-Boosted Tree
+- ROC-AUC: 99.89% (highest among the three models)
+- F1-score: 87.04%
+
+All three trained models and the evaluation comparison CSV are retained.
