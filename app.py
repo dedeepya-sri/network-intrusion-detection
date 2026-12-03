@@ -1,7 +1,9 @@
 import os
 
-os.environ["JAVA_HOME"] = "/usr/lib/jvm/java-17-openjdk-amd64"
-os.environ["PATH"] = os.environ["JAVA_HOME"] + "/bin:" + os.environ["PATH"]import streamlit as st
+os.environ["JAVA_HOME"] = "/usr/lib/jvm/java-21-openjdk-amd64"
+os.environ["PATH"] = os.environ["JAVA_HOME"] + "/bin:" + os.environ.get("PATH", "")
+
+import streamlit as st
 import pandas as pd
 import tempfile
 import csv
