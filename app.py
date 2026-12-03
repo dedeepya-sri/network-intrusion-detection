@@ -1,7 +1,9 @@
-import streamlit as st
+import os
+
+os.environ["JAVA_HOME"] = "/usr/lib/jvm/java-17-openjdk-amd64"
+os.environ["PATH"] = os.environ["JAVA_HOME"] + "/bin:" + os.environ["PATH"]import streamlit as st
 import pandas as pd
 import tempfile
-import os
 import csv
 
 from pyspark.sql import SparkSession
