@@ -18,13 +18,15 @@ from pyspark.ml.classification import RandomForestClassificationModel
 # 1. CONFIGURATION
 # ============================================================
 
-HDFS_BASE = "hdfs://localhost:9000/user/anits-csm/models"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-BINARY_PREPROCESSING = HDFS_BASE + "/binary_preprocessing"
-BINARY_MODEL = HDFS_BASE + "/binary_random_forest"
+BINARY_PREPROCESSING = os.path.join(
+    BASE_DIR, "models", "binary_preprocessing"
+)
 
-MULTI_PREPROCESSING = HDFS_BASE + "/multiclass_preprocessing"
-MULTI_MODEL = HDFS_BASE + "/multiclass_random_forest"
+BINARY_MODEL = os.path.join(
+    BASE_DIR, "models", "binary_random_forest"
+)
 
 FEATURE_METADATA = "config/NUSW-NB15_features.csv"
 
